@@ -13,7 +13,7 @@ SKU stands for stock keeping unit. It's a unique identifier for a product that h
     Each character or set of characters in an SKU represents a particular feature of the product. 
 
 ### Examples of SKUs 
-ABC-12345-S-BL (Brand: ABC, Product ID: 12345, Size: Small, Color: Blue)
-01-200-GR-M (Department: 01, Item number: 200, Color: Green, Size: Medium)
-NIK-RN4-10W (Brand: Nike, Model: RN4, Size: 10, Gender: Women)
+    `ABC-12345-S-BL` (Brand: ABC, Product ID: 12345, Size: Small, Color: Blue)
+    `01-200-GR-M` (Department: 01, Item number: 200, Color: Green, Size: Medium)
+    `NIK-RN4-10W` (Brand: Nike, Model: RN4, Size: 10, Gender: Women)
 
